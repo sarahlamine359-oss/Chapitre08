@@ -84,7 +84,7 @@ public class BookShelfSpec {
                         effectiveJava,
                         mythicalManMonth),
                 books,
-                "Books in a bookshelf should be arranged lexicographically by book title");
+                "Books in a bookshelf should be arranged lexicographically by books title");
     }
 
     @Test
