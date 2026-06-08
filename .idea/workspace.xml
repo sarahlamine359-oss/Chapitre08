@@ -4,14 +4,12 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="fb40eeeb-de75-4397-92eb-53a583cef0b2" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/bookstoread/Book.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/bookstoread/BookShelf.java" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/src/bookstoread/BookShelfSpec.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/.gitignore" beforeDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/modules.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
+    <list default="true" id="fb40eeeb-de75-4397-92eb-53a583cef0b2" name="Changes" comment="criteresfournis">
+      <change afterPath="$PROJECT_DIR$/.idea/libraries/assertj_core_3_27_7.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/Chapitre08.iml" beforeDir="false" afterPath="$PROJECT_DIR$/Chapitre08.iml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bookstoread/Book.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bookstoread/Book.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/src/bookstoread/BookShelf.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/bookstoread/BookShelf.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
@@ -28,21 +26,26 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
-  <component name="GitHubPullRequestSearchHistory"><![CDATA[{
-  "lastFilter": {
-    "state": "OPEN",
-    "assignee": "sarahlamine359-oss"
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;sarahlamine359-oss&quot;
   }
-}]]></component>
-  <component name="GithubPullRequestsUISettings"><![CDATA[{
-  "selectedUrlAndAccountId": {
-    "url": "https://github.com/sarahlamine359-oss/Chapitre08.git",
-    "accountId": "31dc9df7-6f6b-4ab6-afb7-d8800c2d5c60"
+}</component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/sarahlamine359-oss/Chapitre08.git&quot;,
+    &quot;accountId&quot;: &quot;31dc9df7-6f6b-4ab6-afb7-d8800c2d5c60&quot;
   }
-}]]></component>
-  <component name="ProjectColorInfo"><![CDATA[{
-  "associatedIndex": 6
-}]]></component>
+}</component>
+  <component name="HighlightingSettingsPerFile">
+    <setting file="file://$PROJECT_DIR$/src/bookstoread/BookShelf.java" root0="FORCE_HIGHLIGHTING" />
+    <setting file="file://$PROJECT_DIR$/src/bookstoread/BookShelfSpec.java" root0="SKIP_INSPECTION" />
+    <setting file="file://$PROJECT_DIR$/src/bookstoread/BookShelfSpec.java" root0="SKIP_INSPECTION" />
+  </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="3EfVJsKjGQEvmUdqB9oFm1a7LRQ" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
@@ -50,10 +53,26 @@
   </component>
   <component name="PropertiesComponent"><![CDATA[{
   "keyToString": {
+    "Downloaded.Files.Path.Enabled": "false",
+    "JUnit.BookShelfSpec.booksInBookShelfAreInInsertionOrderAfterCallingArrange.executor": "Run",
+    "JUnit.BookShelfSpec.booksReturnedFromBookShelfIsImmutableForClient.executor": "Run",
+    "JUnit.BookShelfSpec.bookshelfArrangedByBookTitle.executor": "Run",
+    "JUnit.BookShelfSpec.bookshelfArrangedByUserProvidedCriteria.executor": "Run",
+    "JUnit.BookShelfSpec.bookshelfContainsTwoBooksWhenTwoBookAdded.executor": "Run",
+    "JUnit.BookShelfSpec.bookshelfContainsTwoBooksWhenTwoBooksAdded.executor": "Run",
+    "JUnit.BookShelfSpec.emptyBookShelfWhenAddIsCalledWithoutBooks.executor": "Run",
+    "JUnit.BookShelfSpec.executor": "Debug",
+    "JUnit.BookShelfSpec.groupBooksInsideBookShelfByPublicationYear.executor": "Run",
+    "JUnit.BookShelfSpec.shelfEmptyWhenNoBookAdded.executor": "Run",
     "ModuleVcsDetector.initialDetectionPerformed": "true",
+    "Repository.Attach.Annotations": "false",
+    "Repository.Attach.JavaDocs": "false",
+    "Repository.Attach.Sources": "false",
     "RunOnceActivity.ShowReadmeOnStart": "true",
+    "RunOnceActivity.TerminalTabsStorage.copyFrom.TerminalArrangementManager.252": "true",
     "RunOnceActivity.git.unshallow": "true",
     "RunOnceActivity.typescript.service.memoryLimit.init": "true",
+    "SHARE_PROJECT_CONFIGURATION_FILES": "true",
     "git-widget-placeholder": "master",
     "kotlin-language-version-configured": "true",
     "node.js.detected.package.eslint": "true",
@@ -61,9 +80,103 @@
     "node.js.selected.package.eslint": "(autodetect)",
     "node.js.selected.package.tslint": "(autodetect)",
     "nodejs_package_manager_path": "npm",
+    "project.structure.last.edited": "Libraries",
+    "project.structure.proportion": "0.15",
+    "project.structure.side.proportion": "0.2",
     "vue.rearranger.settings.migration": "true"
   }
 }]]></component>
+  <component name="RunManager" selected="JUnit.BookShelfSpec.groupBooksInsideBookShelfByPublicationYear">
+    <configuration name="BookShelfSpec.booksInBookShelfAreInInsertionOrderAfterCallingArrange" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="CHapitre08" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="bookstoread.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="bookstoread" />
+      <option name="MAIN_CLASS_NAME" value="bookstoread.BookShelfSpec" />
+      <option name="METHOD_NAME" value="booksInBookShelfAreInInsertionOrderAfterCallingArrange" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookShelfSpec.booksReturnedFromBookShelfIsImmutableForClient" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="CHapitre08" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="bookstoread.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="bookstoread" />
+      <option name="MAIN_CLASS_NAME" value="bookstoread.BookShelfSpec" />
+      <option name="METHOD_NAME" value="booksReturnedFromBookShelfIsImmutableForClient" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookShelfSpec.bookshelfArrangedByBookTitle" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="CHapitre08" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="bookstoread.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="bookstoread" />
+      <option name="MAIN_CLASS_NAME" value="bookstoread.BookShelfSpec" />
+      <option name="METHOD_NAME" value="bookshelfArrangedByBookTitle" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookShelfSpec.bookshelfArrangedByUserProvidedCriteria" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="CHapitre08" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="bookstoread.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="bookstoread" />
+      <option name="MAIN_CLASS_NAME" value="bookstoread.BookShelfSpec" />
+      <option name="METHOD_NAME" value="bookshelfArrangedByUserProvidedCriteria" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="BookShelfSpec.groupBooksInsideBookShelfByPublicationYear" type="JUnit" factoryName="JUnit" temporary="true" nameIsGenerated="true">
+      <module name="CHapitre08" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="bookstoread.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <option name="PACKAGE_NAME" value="bookstoread" />
+      <option name="MAIN_CLASS_NAME" value="bookstoread.BookShelfSpec" />
+      <option name="METHOD_NAME" value="groupBooksInsideBookShelfByPublicationYear" />
+      <option name="TEST_OBJECT" value="method" />
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <recent_temporary>
+      <list>
+        <item itemvalue="JUnit.BookShelfSpec.groupBooksInsideBookShelfByPublicationYear" />
+        <item itemvalue="JUnit.BookShelfSpec.bookshelfArrangedByUserProvidedCriteria" />
+        <item itemvalue="JUnit.BookShelfSpec.booksInBookShelfAreInInsertionOrderAfterCallingArrange" />
+        <item itemvalue="JUnit.BookShelfSpec.bookshelfArrangedByBookTitle" />
+        <item itemvalue="JUnit.BookShelfSpec.booksReturnedFromBookShelfIsImmutableForClient" />
+      </list>
+    </recent_temporary>
+  </component>
   <component name="SharedIndexes">
     <attachedChunks>
       <set>
@@ -79,11 +192,90 @@
       <option name="number" value="Default" />
       <option name="presentableId" value="Default" />
       <updated>1780569544293</updated>
-      <workItem from="1780569545683" duration="853000" />
+      <workItem from="1780569545683" duration="1458000" />
+      <workItem from="1780838415465" duration="9197000" />
+      <workItem from="1780861459945" duration="3793000" />
+      <workItem from="1780900484205" duration="8767000" />
     </task>
+    <task id="LOCAL-00001" summary="bypublicationAnnée">
+      <option name="closed" value="true" />
+      <created>1780911198636</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1780911198636</updated>
+    </task>
+    <task id="LOCAL-00002" summary="DeuxlivresontAjouter">
+      <option name="closed" value="true" />
+      <created>1780911797279</created>
+      <option name="number" value="00002" />
+      <option name="presentableId" value="LOCAL-00002" />
+      <option name="project" value="LOCAL" />
+      <updated>1780911797279</updated>
+    </task>
+    <task id="LOCAL-00003" summary="Etagerealivresvide">
+      <option name="closed" value="true" />
+      <created>1780912099446</created>
+      <option name="number" value="00003" />
+      <option name="presentableId" value="LOCAL-00003" />
+      <option name="project" value="LOCAL" />
+      <updated>1780912099446</updated>
+    </task>
+    <task id="LOCAL-00004" summary="Bibliothequearrangeeparlivre">
+      <option name="closed" value="true" />
+      <created>1780912362284</created>
+      <option name="number" value="00004" />
+      <option name="presentableId" value="LOCAL-00004" />
+      <option name="project" value="LOCAL" />
+      <updated>1780912362284</updated>
+    </task>
+    <task id="LOCAL-00005" summary="groupementdelabibiotheque">
+      <option name="closed" value="true" />
+      <created>1780912577906</created>
+      <option name="number" value="00005" />
+      <option name="presentableId" value="LOCAL-00005" />
+      <option name="project" value="LOCAL" />
+      <updated>1780912577906</updated>
+    </task>
+    <task id="LOCAL-00006" summary="bibiothequedansletagereAn">
+      <option name="closed" value="true" />
+      <created>1780912782709</created>
+      <option name="number" value="00006" />
+      <option name="presentableId" value="LOCAL-00006" />
+      <option name="project" value="LOCAL" />
+      <updated>1780912782709</updated>
+    </task>
+    <task id="LOCAL-00007" summary="Anneedepublication">
+      <option name="closed" value="true" />
+      <created>1780912862782</created>
+      <option name="number" value="00007" />
+      <option name="presentableId" value="LOCAL-00007" />
+      <option name="project" value="LOCAL" />
+      <updated>1780912862782</updated>
+    </task>
+    <task id="LOCAL-00008" summary="criteresfournis">
+      <option name="closed" value="true" />
+      <created>1780912956313</created>
+      <option name="number" value="00008" />
+      <option name="presentableId" value="LOCAL-00008" />
+      <option name="project" value="LOCAL" />
+      <updated>1780912956313</updated>
+    </task>
+    <option name="localTasksCounter" value="9" />
     <servers />
   </component>
   <component name="TypeScriptGeneratedFilesManager">
     <option name="version" value="3" />
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="bypublicationAnnée" />
+    <MESSAGE value="DeuxlivresontAjouter" />
+    <MESSAGE value="Etagerealivresvide" />
+    <MESSAGE value="Bibliothequearrangeeparlivre" />
+    <MESSAGE value="groupementdelabibiotheque" />
+    <MESSAGE value="bibiothequedansletagereAn" />
+    <MESSAGE value="Anneedepublication" />
+    <MESSAGE value="criteresfournis" />
+    <option name="LAST_COMMIT_MESSAGE" value="criteresfournis" />
   </component>
 </project>
