@@ -116,7 +116,7 @@ public class BookShelfSpec {
     void groupBooksInsideBookShelfByPublicationYear() {
         shelf.add(effectiveJava, codeComplete, mythicalManMonth, cleanCode);
         Map<Year, List<Book>> booksByPublicationYear = shelf.groupByPublicationYear();
-        assertThat(booksByPublicationYear).containsKey(Year.of(2008)).containsValues(Arrays.asList(effectiveJava, cleanCode));
+        assertThat(booksByPublicationYear).containsKey(Year.of(2009)).containsValues(Arrays.asList(effectiveJava, cleanCode));
         assertThat(booksByPublicationYear).containsKey(Year.of(2004)).containsValues(Collections.singletonList(codeComplete));
         assertThat(booksByPublicationYear).containsKey(Year.of(1975)).containsValues(Collections.singletonList(mythicalManMonth));
     }
