@@ -59,7 +59,7 @@ public class BookShelfSpec {
         List<Book> books = shelf.books();
 
         assertTrue(books.isEmpty(),
-                "BookShelf should be empty.");
+                "BookShelf shoulds be empty.");
     }
 
     @Test
