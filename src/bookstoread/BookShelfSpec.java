@@ -101,7 +101,7 @@ public class BookShelfSpec {
                         codeComplete,
                         mythicalManMonth),
                 books,
-                "Books in bookshelf are in insertion order");
+                "Book in bookshelf are in insertion order");
     }
 
     @Test
